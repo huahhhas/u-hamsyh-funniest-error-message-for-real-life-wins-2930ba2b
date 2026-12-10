@@ -7,7 +7,7 @@ to /output/entry.txt. Deterministic, stdlib only, no network.
 
 import os
 
-ENTRY = "Error 408: Request Timeout \u2014 your brain took too long to remember why you walked into this room."
+ENTRY = "Error 408: Request Timeout \u2014 you forgot why you walked into this room and now you\u2019re just standing here."
 
 
 def main() -> None:
